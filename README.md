@@ -10,7 +10,7 @@ Swipe left to mark a photo for deletion, right to keep it.
 
 ```
 npm install
-npx expo login
+npx expo login --no-browser
 npx expo start --tunnel
 ```
 
